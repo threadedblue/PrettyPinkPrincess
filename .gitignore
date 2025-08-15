@@ -1,0 +1,8 @@
+outputs/highres/
+cache/
+*.tmp
+*.png
+*.glb
+*.jpg
+*.blend*
+*.pages

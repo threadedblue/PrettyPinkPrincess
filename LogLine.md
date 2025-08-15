@@ -1,0 +1,1 @@
+A private eye must find the whereabouts of a rich, spoiled young woman who has gone missing and bring her home.  She teaches him about the nature  of radical causes and society at large.  

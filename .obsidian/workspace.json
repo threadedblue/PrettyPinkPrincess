@@ -1,0 +1,187 @@
+{
+  "main": {
+    "id": "61a93a92d25a0a8d",
+    "type": "split",
+    "children": [
+      {
+        "id": "f8bc642f98a66e62",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0d56a2494717e56e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Treatment.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Treatment"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "499143a7403d6d5e",
+    "type": "split",
+    "children": [
+      {
+        "id": "6376a6fd3d23c173",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d6eafe793cca419f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "c8953168429e4698",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "d3507a531b649286",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "98a500f05b133f51",
+    "type": "split",
+    "children": [
+      {
+        "id": "873ec50495c30d5f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "79fe7656410ede5e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "8b70df5ccf78afda",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "f507d68fe3d0d605",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "863d2b22b15987d6",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "0d56a2494717e56e",
+  "lastOpenFiles": [
+    "1_Just-Stop-Oil-Protesters-Westminster-London-UK-21-Apr-2023.jpg",
+    "PrettyPinkPrincess.code-workspace",
+    "scene-protest-rb.png",
+    "scene-protest-rr.png",
+    "arun.png",
+    "emily.png",
+    "emily1.png",
+    "Treatment.md",
+    "Synopsis.md",
+    "Script.md",
+    "LogLine.md",
+    "scene-protest-r.png",
+    "scene-office0.png",
+    "scene-field-midst.png",
+    "scene-lake.png",
+    "scene-field-afar.png"
+  ]
+}
